@@ -14,7 +14,7 @@ class ProductController extends Controller
         $products = Product::whereIn('status', ['active', 'discontinued'])->latest()->get();
         
         $seoService->setDefaultSeo(
-            'Our Products - Musheeda Solutions',
+            'Our Products',
             'Explore our range of software products designed to streamline your business operations.'
         );
 

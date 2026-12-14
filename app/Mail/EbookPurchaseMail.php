@@ -30,7 +30,7 @@ class EbookPurchaseMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Your E-Book Purchase from Musheeda Solutions',
+            subject: 'Your E-Book Purchase from MUSHEEDA',
         );
     }
 

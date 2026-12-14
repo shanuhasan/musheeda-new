@@ -54,7 +54,7 @@
                 
                 <div class="mb-5">
                     <label class="mb-3 block text-sm font-medium text-slate-800 dark:text-white">Site Name</label>
-                    <input type="text" name="settings[site_name]" value="{{ $settings['site_name'] ?? 'Musheeda Solutions' }}" class="w-full rounded-lg border border-slate-300 bg-transparent px-5 py-3 text-slate-800 outline-none transition focus:border-brand-500 active:border-brand-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white" />
+                    <input type="text" name="settings[site_name]" value="{{ $settings['site_name'] ?? 'MUSHEEDA' }}" class="w-full rounded-lg border border-slate-300 bg-transparent px-5 py-3 text-slate-800 outline-none transition focus:border-brand-500 active:border-brand-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white" />
                 </div>
                 
                 <div class="mb-5">
@@ -132,12 +132,12 @@
                 
                 <div class="mb-5">
                     <label class="mb-3 block text-sm font-medium text-slate-800 dark:text-white">Footer About Text</label>
-                    <textarea name="settings[footer_about]" rows="4" class="w-full rounded-lg border border-slate-300 bg-transparent px-5 py-3 text-slate-800 outline-none transition focus:border-brand-500 active:border-brand-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white">{{ $settings['footer_about'] ?? 'Musheeda Solutions provides cutting edge IT services.' }}</textarea>
+                    <textarea name="settings[footer_about]" rows="4" class="w-full rounded-lg border border-slate-300 bg-transparent px-5 py-3 text-slate-800 outline-none transition focus:border-brand-500 active:border-brand-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white">{{ $settings['footer_about'] ?? 'MUSHEEDA provides cutting edge IT services.' }}</textarea>
                 </div>
                 
                 <div class="mb-5">
                     <label class="mb-3 block text-sm font-medium text-slate-800 dark:text-white">Copyright Text</label>
-                    <input type="text" name="settings[footer_copyright]" value="{{ $settings['footer_copyright'] ?? '© 2026 Musheeda Solutions. All rights reserved.' }}" class="w-full rounded-lg border border-slate-300 bg-transparent px-5 py-3 text-slate-800 outline-none transition focus:border-brand-500 active:border-brand-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white" />
+                    <input type="text" name="settings[footer_copyright]" value="{{ $settings['footer_copyright'] ?? '© 2026 MUSHEEDA. All rights reserved.' }}" class="w-full rounded-lg border border-slate-300 bg-transparent px-5 py-3 text-slate-800 outline-none transition focus:border-brand-500 active:border-brand-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white" />
                 </div>
                 
                 <button type="submit" class="inline-flex items-center justify-center gap-2.5 rounded-lg bg-slate-900 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 px-6 py-3 text-center font-medium text-white hover:bg-slate-800 lg:px-8 xl:px-10">

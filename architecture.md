@@ -1,4 +1,4 @@
-# Musheeda Solutions - Architecture Documentation
+# MUSHEEDA - Architecture Documentation
 
 ## Overview
 This project uses a modular monolith architecture built on **Laravel 11**. It follows Domain-Driven Design principles loosely to keep the codebase maintainable and scalable.

@@ -309,7 +309,7 @@
                             @endif
                         </a>
                         <p class="text-base text-slate-400 mb-8 leading-relaxed max-w-sm">
-                            {{ setting('footer_about', 'Musheeda Solutions provides cutting edge IT services and software solutions designed to accelerate digital transformation.') }}
+                            {{ setting('footer_about', 'MUSHEEDA provides cutting edge IT services and software solutions designed to accelerate digital transformation.') }}
                         </p>
                         
                         <!-- Socials -->
@@ -414,7 +414,7 @@
                 
                 <div class="mt-16 border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
                     <p class="text-sm text-slate-500">
-                        {{ setting('footer_copyright', '© ' . date('Y') . ' Musheeda Solutions. All rights reserved.') }}
+                        {{ setting('footer_copyright', '© ' . date('Y') . ' MUSHEEDA. All rights reserved.') }}
                     </p>
                     <div class="flex space-x-6 text-sm text-slate-500">
                         <a href="/privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a>

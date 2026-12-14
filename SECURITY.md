@@ -1,10 +1,10 @@
 # Security Policy
 
-At Musheeda Solutions, we take the security of our application and user data seriously. This document outlines the security measures in place, our disclosure policy, and recommendations for a secure production environment.
+At MUSHEEDA, we take the security of our application and user data seriously. This document outlines the security measures in place, our disclosure policy, and recommendations for a secure production environment.
 
 ## Supported Versions
 
-Currently, the `main` branch of Musheeda Solutions is actively supported with security updates.
+Currently, the `main` branch of MUSHEEDA is actively supported with security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -13,7 +13,7 @@ Currently, the `main` branch of Musheeda Solutions is actively supported with se
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within Musheeda Solutions, please send an e-mail to our security team at `security@musheeda.com`. All security vulnerabilities will be promptly addressed.
+If you discover a security vulnerability within MUSHEEDA, please send an e-mail to our security team at `security@musheeda.com`. All security vulnerabilities will be promptly addressed.
 
 Please include the following information in your report:
 - A description of the vulnerability.
@@ -53,7 +53,7 @@ During our security audits, we have strictly adhered to best practices, implemen
 
 ## Production Deployment Recommendations
 
-When deploying Musheeda Solutions to production, it is vital to ensure the environment is configured securely:
+When deploying MUSHEEDA to production, it is vital to ensure the environment is configured securely:
 
 1. **Disable Debug Mode:** Ensure `APP_DEBUG=false` in your `.env` file to prevent sensitive stack traces and environment variables from being exposed on error screens.
 2. **Enforce HTTPS:** Ensure your web server (Nginx/Apache) redirects all HTTP traffic to HTTPS.

@@ -1,4 +1,4 @@
-# Musheeda Solutions - Database Conventions
+# MUSHEEDA - Database Conventions
 
 1. **Database System**: Defaulting to SQLite for local development; MySQL/PostgreSQL for production.
 2. **Migrations**: All database schema changes MUST be done via migrations. Never modify the database directly.

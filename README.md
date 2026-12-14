@@ -1,4 +1,4 @@
-# Musheeda Solutions
+# MUSHEEDA
 
 Production-ready IT company website and CMS.
 

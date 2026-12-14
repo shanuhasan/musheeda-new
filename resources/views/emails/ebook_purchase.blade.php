@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="utf-8">
-    <title>Your E-Book Purchase from Musheeda Solutions</title>
+    <title>Your E-Book Purchase from MUSHEEDA</title>
 </head>
 <body style="margin:0; padding:24px; background:#f8fafc; font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
     <div style="max-width:560px; margin:0 auto; background:#ffffff; border:1px solid #e2e8f0; border-radius:12px; padding:28px;">
@@ -33,7 +33,7 @@
         <p>If you have any questions or issues opening the file, please reply to this email and we'll be happy to assist you.</p>
 
         <p>Best regards,<br>
-        <strong>Musheeda Solutions Team</strong></p>
+        <strong>MUSHEEDA Team</strong></p>
     </div>
 </body>
 </html>

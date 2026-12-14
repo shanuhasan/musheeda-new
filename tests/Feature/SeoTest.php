@@ -62,7 +62,7 @@ class SeoTest extends TestCase
         $response = $this->get(route('blog.show', 'frontend-render-title'));
 
         $response->assertStatus(200);
-        $response->assertSee('<title>Specific SEO Title for Render - Musheeda Solutions</title>', false);
+        $response->assertSee('<title>Specific SEO Title for Render - MUSHEEDA</title>', false);
         $response->assertSee('name="description" content="Specific SEO description for render"', false);
     }
 }

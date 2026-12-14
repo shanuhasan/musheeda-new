@@ -1,6 +1,6 @@
-# Musheeda Solutions - Production Deployment Guide
+# MUSHEEDA - Production Deployment Guide
 
-This document outlines the necessary steps, requirements, and best practices for deploying the Musheeda Solutions application to a production environment.
+This document outlines the necessary steps, requirements, and best practices for deploying the MUSHEEDA application to a production environment.
 
 ## 1. Server Requirements
 

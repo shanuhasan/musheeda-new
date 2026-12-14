@@ -1,4 +1,4 @@
-# Musheeda Solutions - Coding Conventions
+# MUSHEEDA - Coding Conventions
 
 1. **SOLID Principles**: Adhere to Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.
 2. **Naming Conventions**:

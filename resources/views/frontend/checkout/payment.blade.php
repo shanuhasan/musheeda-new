@@ -28,7 +28,7 @@
         "key": "{{ $razorpayId }}", 
         "amount": "{{ $amount }}", 
         "currency": "INR",
-        "name": "Musheeda Solutions",
+        "name": "MUSHEEDA",
         "description": "{{ $productName }}",
         "image": "{{ asset('img/logo.png') }}",
         "order_id": "{{ $razorpayOrderId }}",

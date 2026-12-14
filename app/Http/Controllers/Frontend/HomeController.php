@@ -30,8 +30,8 @@ class HomeController extends Controller
 
         // Set Default SEO for homepage
         $seoService->setDefaultSeo(
-            setting('site_name', 'Musheeda Solutions') . ' - Custom Software & IT Services',
-            setting('footer_about', 'Musheeda Solutions provides cutting edge IT services and software solutions.')
+            'Custom Software & IT Services', // SeoService appends " - {site name}"
+            setting('footer_about', 'MUSHEEDA provides cutting edge IT services and software solutions.')
         );
 
         return view('frontend.home', compact('services', 'products', 'posts'));

@@ -14,7 +14,7 @@ class ServiceController extends Controller
         $services = Service::active()->orderBy('sort_order')->get();
         
         $seoService->setDefaultSeo(
-            'Our Services - Musheeda Solutions',
+            'Our Services',
             'Explore our professional services including custom software development, ERP, and CRM solutions.'
         );
 
